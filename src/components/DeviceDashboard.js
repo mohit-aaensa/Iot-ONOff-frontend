@@ -84,7 +84,9 @@ export default function DeviceDashboard({ selectedDeviceId }) {
 
         <div>
           <div style={{ marginBottom: 8 }}>
-            <strong>Status:</strong> <span style={{ color: statusColor }}>{status}</span>
+            <strong>Status:</strong> <span style={{ color: statusColor }}>{status} 
+              {count===limit && " (Limit Reached)"}
+            </span>
           </div>
           <div style={{ marginBottom: 8 }}>
             <button onClick={handleReset} style={{ padding: "8px 12px" , background: "#f44336", color: "#fff", border: "none", borderRadius: "4px" }}>Reset Device</button>
